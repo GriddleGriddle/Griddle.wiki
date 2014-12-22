@@ -17,6 +17,7 @@ We're wanting to work on
   - jQuery / reqwest example
   - Server-side rendering example with reactjs.net / node 
 - [Flow](http://flowtype.org/) to check properties
+- Add ability to disable sorting
 
 Potential updates
 ----
