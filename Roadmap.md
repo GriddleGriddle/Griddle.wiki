@@ -2,22 +2,23 @@ Griddle is in development, so there are a few features that are either being act
 
 We're actively working on
 ----
-- Updates to External Results to make it more React-y
-- Infinite Scrolling
-- Unit Test Improvements
-- Better Exceptions + Logging
+- Letting the dust settle on ver0.2.0 and addressing any bugs that may present themselves.
+
+What we're working on next
+----
+- Make the component more accessible
+- Some code clean-up / more tests
 
 We're wanting to work on 
 ----
 - IE8 support
 - Set up TravisCI
-- Accessibility options
 - Improved documentation / examples
   - Flux example
   - jQuery / reqwest example
   - Server-side rendering example with reactjs.net / node 
 - [Flow](http://flowtype.org/) to check properties
-- Add ability to disable sorting
+- Editable grid example
 
 Potential updates
 ----
