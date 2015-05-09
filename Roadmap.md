@@ -23,5 +23,7 @@ We're wanting to work on
 Potential updates
 ----
 - Use Facebook's [Immutable](http://facebook.github.io/immutable-js/) library.
+- Resizable columns
+- Draggable columns
 - *Your feature here!* :+1:
 
