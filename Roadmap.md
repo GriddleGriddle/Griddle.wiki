@@ -25,5 +25,6 @@ Potential updates
 - Use Facebook's [Immutable](http://facebook.github.io/immutable-js/) library.
 - Resizable columns
 - Draggable columns
+- Export to csv|json|xml|pdf|xlsx|name it
 - *Your feature here!* :+1:
 
