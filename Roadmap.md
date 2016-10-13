@@ -26,6 +26,5 @@ Potential updates
 - Resizable columns
 - Draggable columns
 - Export to csv|json|xml|pdf|xlsx|name it
-- Link routing from table view to single view (list of blog posts with Griddle table -> edit single blog post upon click of row item)
 - *Your feature here!* :+1:
 
